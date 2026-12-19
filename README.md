@@ -2,7 +2,7 @@
 <h1 align="center">Omni3Dx <sub><sup>3D</sup></sub></h1>
 <p align="center"><b>Drillholes, sections, models, wireframes and plans in one 3D workspace.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omni3dx/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.5-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omni3dx/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.5.1-0AA9C0?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-DISCOVER%20%C2%B7%20MODEL-33434F?style=flat-square">
@@ -12,7 +12,7 @@ The 3D workspace of the Omni Platform: drillholes, sections, geological and seam
 
 ## Download
 
-The first public release is being prepared. Its installer and user guide will appear on the Releases page.
+Download `Omni3Dx-Setup-3.5.1.exe` from the latest release below. (A user guide will follow.)
 
 **→ [Latest release](https://github.com/Aroharyo/omni3dx/releases/latest)** · [All releases](https://github.com/Aroharyo/omni3dx/releases) · [What's new](CHANGELOG.md)
 
