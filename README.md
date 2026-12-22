@@ -2,7 +2,7 @@
 <h1 align="center">Omni3Dx <sub><sup>3D</sup></sub></h1>
 <p align="center"><b>Drillholes, sections, models, wireframes and plans in one 3D workspace.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omni3dx/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.5.1-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omni3dx/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.6.0-0AA9C0?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-DISCOVER%20%C2%B7%20MODEL-33434F?style=flat-square">
@@ -12,16 +12,20 @@ The 3D workspace of the Omni Platform: drillholes, sections, geological and seam
 
 ## Download
 
-Download `Omni3Dx-Setup-3.5.1.exe` from the latest release below. (A user guide will follow.)
+Download `Omni3Dx-Setup-3.6.0.exe` and the user guide (PDF) from the latest release below.
 
 **→ [Latest release](https://github.com/Aroharyo/omni3dx/releases/latest)** · [All releases](https://github.com/Aroharyo/omni3dx/releases) · [What's new](CHANGELOG.md)
 
 ## What it does
 
-- **391 tools** on 11 tabs, found with Ctrl+K.
+- **408 tools** on 11 tabs, found with Ctrl+K.
 - **Logs and sections:** strip logs, cross-sections and plans from the drillhole database.
 - **Models from logs:** geological and seam models, wireframes and surfaces.
 - **Volumes by bench** and cut/fill.
+- **Workspaces:** keep a whole display (features, symbology, section, camera) under a name and come back to it with one click.
+- **Rules by field:** colour, symbol and size each follow a field of your data.
+- **Structural analysis beside the 3D view:** stereonets, sets, domains, folds, grade direction, fault slip and stress, slope check, best drill direction.
+- **To phone:** one light file of the project inside a box you choose, to look at in 3D in the field (OmniField support is on its way).
 - **Reads 30 file types, writes 17,** including common mine-planning string formats.
 
 ## Requirements
@@ -39,7 +43,7 @@ Download `Omni3Dx-Setup-3.5.1.exe` from the latest release below. (A user guide 
 
 ## User guide
 
-The user guide (PDF) is attached to each release, next to the installer.
+The user guide (PDF) is attached to the release, next to the installer, and opens inside the app from Home › User guide.
 
 ## Your data
 
